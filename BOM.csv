@@ -12,5 +12,6 @@ Ref_no,Part name,Pcs,Link,Cost for all needed parts/min order ($)
 "R1-R10","100 ohm 1/4W 5% carbon film, axial","10","https://www.lcsc.com/product-detail/C120031.html","0.59"
 "R11-R20","10 kohm 1/4W 5% carbon film, axial","10","https://www.lcsc.com/product-detail/C2894649.html?","0.41"
 "R21, R22","5.1 kohm 1/4W 5% carbon film, axial","2","https://www.lcsc.com/product-detail/C120072.html","0.57"
+"Pcb","Manufactured byJlcpcb ","5","Cannot link jlcpcb quote as it is not a function. Proof of cost may be found in pics.","8.30"
 "-","3D printing costs","-","-","2.50"
 "","","","Total cost","49.70"
