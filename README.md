@@ -49,7 +49,7 @@ Actual marimba and solenoids for my project
 | `R1-R10` | 100 ohm 1/4W 5% carbon film, axial | 10 | [LCSC C120031](https://lcsc.com) | 0.59 |
 | `R11-R20` | 10 kohm 1/4W 5% carbon film, axial | 10 | [LCSC C2894649](https://lcsc.com?) | 0.41 |
 | `R21, R22` | 5.1 kohm 1/4W 5% carbon film, axial | 2 | [LCSC C120072](https://lcsc.com) | 0.57 |
+| `Pcb` | Manufactured byJlcpcb | 5 | Cannot link jlcpcb quote as it is not a function. Proof of cost may be found in pics. | 8.30 |
 | `-` | 3D printing costs | - | - | 2.50 |
-| | | | **(Total cost):** | **49.70 \$** |
-
+| | | | **(Total cost):** | **58.00 \$** |
 
