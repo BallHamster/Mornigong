@@ -9,8 +9,9 @@ This project uses 10 solenoids, a solenoid driver board (made by me), an esp32-c
 
 Actual marimba and solenoids for my project
 <img src="pics/driver board.png" alt="Driver board" width="600">
-
 3d design of the driver board
+<img src="pics/scheamtic.png" alt="Schematic" width="600">
+Schematic of driver board
 ## How to make it:
 - 3d print 10 of the "part_studio.stl" files, and assemble them following "assembly.step"
 - Fasten the solenoids to the 3d printed frame, and the frame to your marimba
